@@ -2,6 +2,16 @@
 
 Nalla-Nudi is a professional-grade offline bridge-dictionary Android application. It provides users with a comprehensive STEM technical glossary, designed to be a fast, modern, and reliable educational tool.
 
+## App Screenshots
+
+<p align="center">
+  <img src="screenshots/home.png" width="250" alt="Home Screen">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/my_list.png" width="250" alt="My List Screen">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/flashcards.png" width="250" alt="Flashcards Screen">
+</p>
+
 ## Features
 
 - **Offline Dictionary:** Access the full STEM technical glossary without an internet connection.
